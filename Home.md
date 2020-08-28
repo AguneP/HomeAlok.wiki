@@ -1,3 +1,3 @@
-Bem vindo a wiki do *HomeAlok*!
+# Bem vindo a wiki do *HomeAlok*!
 
-Olá, Pedro Agune e Rodrigues!!!
+*HomeAlok* é uma empresa de aluguel de casas e apartamentos.
