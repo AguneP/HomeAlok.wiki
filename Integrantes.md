@@ -36,3 +36,16 @@ Aluno de graduação no 4º semestre curso de **Ciência da Computação** da Un
 ### Habilidades e Conhecimentos
 * C e C++ intermediário.
 * Curso Udacity sobre Linux.
+
+## Henrique Paoletti Rodrigues
+
+Aluno de graduação no 4º semestre curso de **Ciência da Computação** da Universidade Presberitana Mackenzie.
+
+### Área de interesse
+
+* desenvolvimento de app's para auxilio a **área da saude**.
+
+### Habilidades e Conhecimentos
+
+* C, C++ intermidiário.
+* Phyton intermediário.
