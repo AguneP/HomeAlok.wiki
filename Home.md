@@ -1,2 +1,3 @@
-Welcome to the HomeAlok wiki!
-Olá Pedro Agune e Rodrigues!!!
+Bem vindo a wiki do *HomeAlok*!
+
+Olá, Pedro Agune e Rodrigues!!!
