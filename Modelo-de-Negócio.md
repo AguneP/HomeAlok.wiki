@@ -5,7 +5,7 @@ Somos uma empresa onde proprietários podem anunciar seus imóveis para alugar p
 * **Proprietário**
 * **Inquilino**
 * **Gerente**
-* **Financeiro**
+* **Financeiro(meio de cobrança)**
 
 ## Atividades de Negócio
 
