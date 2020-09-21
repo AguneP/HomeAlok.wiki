@@ -8,6 +8,9 @@ Rn2 | Pagamento pode ser efetuado em até 5 dias.
 Rn3 | Proprietário não pode ter antecedentes criminais graves.
 Rn4 | Inquilino não pode ter antecedentes criminais graves.
 Rn5 | O proprietário precisa ter comprovante de residência.
+Rn6 | O usuário deve ter uma conta válida no sistema.
+Rn7 | O imóvel tem de estar disponível.
+Rn8 | O imóvel deve estar em condição regular.
 
 ## Casos de Anunciar imóvel – Visão Proprietário
 Identificador | UC001
