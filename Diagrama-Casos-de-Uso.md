@@ -10,7 +10,7 @@
 ### Casos de Uso
 * Alugar imóvel: Ato de fazer a reserva de um imóvel por um período de tempo, mediante pagamento.
 * Cancelar reserva: Ato de cancelar a reserva, mediante a devolução do pagamento menos a taxa de cancelamento.
-* Anuncia imóvel: Ato de colocar o imóvel para alugar por um determinado período de tempo.
+* Anuncia imóvel: Ato de colocar o imóvel para alugar por um determinado período de tempo e valor.
 * Cancelar imóvel: Ato de negar a reserva do inquilino e ou de cancelar o anuncio. 
 * Fiscalizar: Ato de fiscalizar a legitimidade do anuncio, do inquilino e do proprietário.
 * Verificar pagamento: Ato de Fiscalizar o pagamento do inquilino e verificar o envio para o proprietário.
