@@ -27,7 +27,7 @@ Pontos de inclusão | Não há
 Pontos de extensão | Não há
 
 ### Fluxo principal:
-Ação do autor | Ação do sistema
+Ação do ator| Ação do sistema
 --------------|-----------------
 1- seleciona o imovel que deseja ser alugado. | 2- Mostra as informações do imovel: localização, imagens, a descrição do imovel, o preço diário da estadia e serviços extras disponíveis.<br> 3- Disponibiliza a entrada do o período da estadia.
 4- Insere o período da estadia. | 5- Exibe o preço total da estadia, incluindo as diárias e serviços.<br>6- pede a confirmação da reserva para o usuário.
@@ -36,51 +36,51 @@ Ação do autor | Ação do sistema
 
 ### Fluxos alternativos:
 3- o sistema não disponibiliza a seleção de data para locação.
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|-------------
 -----------| 4- retorna o usuário para a pagina do imóvel e exibe uma mensagem de erro.
 
 4- inquilino selecionou uma estadia indisponível (tempo de mais ou invadindo a reserva de outro inquilino).
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|--------------
 -----------|5- exibe uma mensagem dizendo que a data é inválida e retorna o usuário para a seleção do tempo de estadia.
 
 6- falha ao mandar o pedido de confirmação.
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|-------------
 -----------| 7- retorna o usuário para a pagina do imóvel e exibe uma mensagem de erro.
 
 7- usuário não confirma a reserva.
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|--------------
 -----------|8- retorna o usuário para a pagina do imóvel com o tempo de estadia e valores salvos.
 
 9- ocorre falha ao enviar a solicitação de cobrança.
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|-------------
 -----------| 10- retorna o usuário a confirmação de reserva e exibe uma mensagem de erro.
 
 10- o usuário não efetua o pagamento no período determinado.
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|--------------
 -----------| 11- envia uma mensagem a usuário falando que o processo de locação foi cancelado.<br>12- remove a reserva do sistema.
 
 0.1- o usuário sai da pagina do imóvel.
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|--------------
 -----------| 1- retorna o usuário para a página de seleção de imóvel.
 
 7.1- o usuário cancela a reserva antes do pagamento.
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|--------------
 -----------| 8- envia uma mensagem confirmando o cancelamento da reserva.<br>9- remove a locação do sistema.
 
 10.1- o usuário cancela a reserva após o pagamento.
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|--------------
 -----------|11- envia uma mensagem de cancelamento para o usuário e proprietário.<br>12- remove a reserva do sistema.<br>13- estorna o valor pago pela reserva.
 
 14- falha no estorno do valor da locação.
-Ação autor | Ação sistema
+Ação ator | Ação sistema
 -----------|--------------
 -----------| 15- exibe uma mensagem de erro e o e-mail do responsável pelas transações financeiras, pede para o usuário entrar em contato pelo e-mail e com o seu banco.
