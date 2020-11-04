@@ -1,4 +1,4 @@
-![Diagrama de classes](https://user-images.githubusercontent.com/47366164/96289263-1b860100-0fbb-11eb-8294-dcfabe6cb51d.png)
+![Diagrama de Classes Revisão](https://user-images.githubusercontent.com/47366164/98139753-4f11c800-1ea3-11eb-9113-30069db4ca2e.png)
 
 ### Dicionário:
 * **Inquilino Físico**:
