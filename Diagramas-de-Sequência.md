@@ -4,7 +4,7 @@
 
 ## Nicollas Escobar Mosca, TIA: 31969968
 ### Fiscaliza Reserva
-![Diagrama_do_anao](https://user-images.githubusercontent.com/47366164/98856795-e09dae80-243c-11eb-91bf-ce876ef5fdad.jpg)
+![Diagrama_do_anao](https://user-images.githubusercontent.com/47366164/99098690-1a46f480-25b8-11eb-82d5-573991000cf3.jpg)
 
 ## Henrique Paoletti Rodrigues, TIA: 31910289
 ### Alugar Imóvel
